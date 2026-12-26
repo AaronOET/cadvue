@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cadvue"
-version = "0.1.0"
+version = "1.0.0"
 authors = [
     { name = "aaronchh", email = "aaronhsu219@gmail.com" },
 ]
-description = "View CAD files and report their dimensions (STEP .stp / .step)"
+description = "View CAD files and report their dimensions (STEP .stp / .step, STL .stl)"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
@@ -33,6 +33,7 @@ Homepage = "https://github.com/AaronOET/cadvue"
 [project.scripts]
 cadvue = "cadvue.cli:main"
 stpvue = "cadvue.stpvue:main"
+stlvue = "cadvue.stlvue:main"
 
 [tool.setuptools.packages.find]
 include = ["cadvue*"]
